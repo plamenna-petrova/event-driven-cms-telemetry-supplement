@@ -16,5 +16,6 @@ Start with `S0-supplement.md`. It gives an overview of every result and describe
 | `S7-report-without-the-eight-broker-runs.json` | Machine-readable report, 280 runs |
 | `S8-flagged-rows-over-time.pdf` | Figure: runs with a signal above its limit, by time from the start of the fault |
 | `S9-forest-forms.md` | Why the two forms of the waiting-time forest differ (exploratory) |
+| `S10-alarm-signals-and-limits.md` | The alarm signals of both telemetry sets with their limits, and the rule for the limit on processor use |
 
 The raw telemetry and the per-row records of the scoring are kept by the author.

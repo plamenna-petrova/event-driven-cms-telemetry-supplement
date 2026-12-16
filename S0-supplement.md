@@ -15,6 +15,7 @@ Everything below is computed from the 288 runs of the campaign by the scoring pr
 | `S7-report-without-the-eight-broker-runs.json` | The same for the 280 runs | `3a182774584b8914…` |
 | `S8-flagged-rows-over-time.pdf` | Figure: for each fault, the runs (of 24) in which a signal of conventional telemetry or of the extension exceeded its limit, by time from the start of the fault (threshold rules, exploratory) | `88c6f0d5e984e8ee…` |
 | `S9-forest-forms.md` | Why the two forms of the waiting-time forest differ: detection by this forest alone under thirteen variants of the fit, the limit and the signals read, and the effect of a raised value inserted into fault-free rows (exploratory, added after the scoring) | `69c0a93e5bf77961…` |
+| `S10-alarm-signals-and-limits.md` | The 25 and 22 alarm signals of the two telemetry sets with the limit of each in every fit, the rule and the values of the limit on processor use per node, and the hash of the dated rules file | `7ee9da9f04ede81d…` |
 
 ## Runs
 
@@ -348,6 +349,6 @@ Counted from the onset, as in the study, 31 of these 48 runs are detected. The c
 
 - The size of a scrape in bytes and the processor time of the instrumentation (not measured).
 - Tables of the per-cell fill counts of the forests and classifiers and of the results per rotation: these are in the machine-readable reports S6 and S7 only.
-- The list of recorded signals that belong to no alarm set: it is in the signal lists of the study, which are not part of this supplement.
+- The list of recorded signals that belong to no alarm set. The alarm signals themselves are in S10.
 - The raw telemetry and the per-row records of the scoring (about 25 MB), which are kept by the author.
 - A tracing baseline.
