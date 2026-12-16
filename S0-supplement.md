@@ -14,6 +14,7 @@ Everything below is computed from the 288 runs of the campaign by the scoring pr
 | `S6-report-all-runs.json` | Machine-readable report of the scoring program, all 288 runs: everything in S1 and S5, and also the results per rotation, the fill counts of forests and classifiers and the runs behind every count | `ecf7213aae7a083e…` |
 | `S7-report-without-the-eight-broker-runs.json` | The same for the 280 runs | `3a182774584b8914…` |
 | `S8-flagged-rows-over-time.pdf` | Figure: for each fault, the runs (of 24) in which a signal of conventional telemetry or of the extension exceeded its limit, by time from the start of the fault (threshold rules, exploratory) | `88c6f0d5e984e8ee…` |
+| `S9-forest-forms.md` | Why the two forms of the waiting-time forest differ: detection by this forest alone under thirteen variants of the fit, the limit and the signals read, and the effect of a raised value inserted into fault-free rows (exploratory, added after the scoring) | `69c0a93e5bf77961…` |
 
 ## Runs
 
@@ -284,6 +285,7 @@ Further descriptive observations:
 - Media pod replacement under thresholds: 9 of 24 detected. In 5 of the 15 others one row was flagged, in 10 none. With the narrower limit on node processor use 22 of 24, through the restarting container.
 - The four false alarms of the conventional thresholds are surges of consumed messages: three 75 to 140 s after the start of the load, one in a fault-free run at 1650 s.
 - Detect-then-classify: the loss against classification with the onset known lies in the Media pod replacements that raised no alarm. 143 of 144 item-level runs are classified correctly (S4).
+- The two forms of the waiting-time forest (S9): the plain form flags a row only when several waiting times are raised together, and a single lost outcome raises one. Both forms detect fewer faults when fitted on fault-free runs only.
 - Also descriptive: the cost of the added telemetry, given above, and the data behind Figs. 2 to 4 of the paper and behind the figure S8.
 
 ## Control series for the verification queries (exploratory)
