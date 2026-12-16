@@ -244,6 +244,15 @@ Conventional classifier (onset known, 60 s) refitted with and without its three 
 | L2 | without node CPU (34) | 0.589 | 14.2 | 9.6 | 3.8 |
 | L2 | node CPU alone (3) | 0.610 | 13.2 | 0 | 6.8 |
 
+Classifier of the extension (onset known, 60 s) refitted without the same three features, by the same method, as means over the five seeds (analysis of 16 December). The fit with all 69 features reproduced the stored labels of every run.
+
+| Workload | Features | Macro-F1 | Outbox faults correct (of 48) | Item-level faults correct (of 72) | Component-level faults correct (of 48) | Fault-free correct (of 12) |
+|---|---|---|---|---|---|---|
+| L1 | all 69 (69) | 0.998 | 47.8 | 71.8 | 48 | 12 |
+| L1 | without node CPU (66) | 0.981 | 47 | 71 | 46.4 | 12 |
+| L2 | all 69 (69) | 0.998 | 47.8 | 71.8 | 48 | 12 |
+| L2 | without node CPU (66) | 0.983 | 47.2 | 71.2 | 47.6 | 11 |
+
 Counts of pending records as a detector. The campaign keeps the number of pending records of each outbox as a classifier feature and not as an alarm signal. Here the counts of the three outboxes on the publication path are scored as threshold signals of their own, under the rule for counts (the larger of the fault-free maximum and Q3 + 3 IQR, plus 1), with the same rotations, alarm rule and detection windows. Runs with an alarm that opens within the window, of 24 per fault:
 
 | Fault | 30 s | 45 s | 60 s | 90 s | 120 s |
