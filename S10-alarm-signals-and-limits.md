@@ -61,6 +61,22 @@ The limit of a signal comes from the fault-free runs of the eleven training bloc
 | media outbox deadline overruns | event | 0 | 0 |
 | saga outbox deadline overruns | event | 0 | 0 |
 
+## Flow balances with a limit of 1
+
+A flow balance is a ratio, so its limit cannot exceed 1. Where the largest fault-free value of a flow balance is 1, its limit is 1 and the balance cannot flag in that fit under the primary rule. Fits in which this holds, of the twelve per workload:
+
+| Flow balance | L1 | L2 |
+|---|---|---|
+| requests succeeded -> published by content drought | 0 of 12 | 0 of 12 |
+| published by content -> consumed: media validation drought | 0 of 12 | 11 of 12 |
+| consumed: media validation -> published by media drought | 0 of 12 | 0 of 12 |
+| published by media -> consumed: saga events drought | 0 of 12 | 0 of 12 |
+| consumed: saga events -> published by saga drought | 0 of 12 | 0 of 12 |
+| published by saga -> consumed: content outcomes drought | 11 of 12 | 0 of 12 |
+| requests succeeded -> consumed: content outcomes drought | 0 of 12 | 0 of 12 |
+
+2 of the 7 flow balances reach a limit of 1 in at least one fit. The flow balance variant in S0, S1 and S5 lets such a balance flag on a complete shortfall in two consecutive rows.
+
 ## Processor use per node
 
 The primary rule sets the limit of processor use per node to the largest fault-free value plus a quarter of the distance from that value to full use: limit = maximum + 0.25 x (1 - maximum). The table gives both for every fit, as fractions of full use. The narrower variant reported in the paper uses the general rule for a signal without this addition.
