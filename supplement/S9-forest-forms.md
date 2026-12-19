@@ -51,4 +51,4 @@ The named waiting times of the fault-free rows that set the limit were replaced 
 - A looser limit does not change this, and neither does leaving out the canary and the write probe. Without these two signals the two-largest form raised no alarm in fault-free time and no longer detected the database lock.
 - Fitted without the lost-outcome runs, the plain form detected some lost outcomes. The unlabelled fault runs in the fit therefore contribute to the difference.
 - Both forms detected fewer faults when fitted on fault-free runs only. The forests of the study are fitted on the unlabelled rows of the training blocks, fault runs included, and their results rest on that rule, which was fixed in advance.
-- These tests do not show that either form is to be preferred. The two-largest form detected more faults, the plain form raised fewer alarms in fault-free time, and the two-largest form does not show which waiting time rose.
+- The two-largest form detected more faults. The plain form raised fewer alarms in fault-free time and shows which waiting time rose.

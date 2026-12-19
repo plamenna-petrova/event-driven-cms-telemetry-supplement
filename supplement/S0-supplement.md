@@ -14,7 +14,7 @@ Everything below is computed from the 288 runs of the campaign by the scoring pr
 | `S6-report-all-runs.json` | Machine-readable report of the scoring program, all 288 runs: everything in S1 and S5, and also the results per rotation, the fill counts of forests and classifiers and the runs behind every count | `ecf7213aae7a083e…` |
 | `S7-report-without-the-eight-broker-runs.json` | The same for the 280 runs | `3a182774584b8914…` |
 | `S8-flagged-rows-over-time.pdf` | Figure: for each fault, the runs (of 24) in which a signal of conventional telemetry or of the extension exceeded its limit, by time from the start of the fault (threshold rules, exploratory) | `88c6f0d5e984e8ee…` |
-| `S9-forest-forms.md` | Why the two forms of the waiting-time forest differ: detection by this forest alone under thirteen variants of the fit, the limit and the signals read, and the effect of a raised value inserted into fault-free rows (exploratory, added after the scoring) | `69c0a93e5bf77961…` |
+| `S9-forest-forms.md` | Why the two forms of the waiting-time forest differ: detection by this forest alone under thirteen variants of the fit, the limit and the signals read, and the effect of a raised value inserted into fault-free rows (exploratory, added after the scoring) | `2763bfff20612a28…` |
 | `S10-alarm-signals-and-limits.md` | The 25 and 22 alarm signals of the two telemetry sets with the limit of each in every fit, the fits in which a flow balance has a limit of 1, the rule and the values of the limit on processor use per node, and the hash of the dated rules file | `5abbedbe4b9ad1cf…` |
 
 ## Runs
