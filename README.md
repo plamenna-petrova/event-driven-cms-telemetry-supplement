@@ -1,6 +1,6 @@
 # Supplement: Fault Detection and Classification from Telemetry in an Event-Driven Content Management System
 
-This repository holds the supplementary material of the paper of the same title by P. Petrova. The files are in the folder [`supplement`](supplement). This page describes the study in brief, the content of the folder and how to read it.
+This repository holds the supplementary material of the paper of the same title by P. Petrova. The files are in the folder [`src`](src). This page describes the study in brief, the content of the folder and how to read it.
 
 ## The study
 
@@ -18,21 +18,21 @@ The campaign covers twelve conditions: ten faults, a traffic burst and fault-fre
 
 ## Content of the folder
 
-Start with [`S0-supplement.md`](supplement/S0-supplement.md). It gives an overview of every result and describes the other files.
+Start with [`S0-supplement.md`](src/S0-supplement.md). It gives an overview of every result and describes the other files.
 
 | File | Content |
 |---|---|
-| [`S0-supplement.md`](supplement/S0-supplement.md) | Overview: detection under every detector and variant, classification, exploratory analyses, the control series and notes on the campaign |
-| [`S1-report-all-runs.md`](supplement/S1-report-all-runs.md) | Full report of the scoring program, all 288 runs |
-| [`S2-report-without-the-eight-broker-runs.md`](supplement/S2-report-without-the-eight-broker-runs.md) | The same report for 280 runs |
-| [`S3-runs.csv`](supplement/S3-runs.csv) | One line per run |
-| [`S4-classification-per-category.md`](supplement/S4-classification-per-category.md) | Correctly classified runs per category, class and arm |
-| [`S5-detection-with-intervals.md`](supplement/S5-detection-with-intervals.md) | Detection per fault, category and workload, with exact intervals |
-| [`S6-report-all-runs.json`](supplement/S6-report-all-runs.json) | Machine-readable report, all 288 runs |
-| [`S7-report-without-the-eight-broker-runs.json`](supplement/S7-report-without-the-eight-broker-runs.json) | Machine-readable report, 280 runs |
-| [`S8-flagged-rows-over-time.pdf`](supplement/S8-flagged-rows-over-time.pdf) | Figure: runs with a signal above its limit, by time from the start of the fault |
-| [`S9-forest-forms.md`](supplement/S9-forest-forms.md) | Why the two forms of the waiting-time forest differ (exploratory) |
-| [`S10-alarm-signals-and-limits.md`](supplement/S10-alarm-signals-and-limits.md) | The alarm signals of both telemetry sets with their limits, and the rule for the limit on processor use |
+| [`S0-supplement.md`](src/S0-supplement.md) | Overview: detection under every detector and variant, classification, exploratory analyses, the control series and notes on the campaign |
+| [`S1-report-all-runs.md`](src/S1-report-all-runs.md) | Full report of the scoring program, all 288 runs |
+| [`S2-report-without-the-eight-broker-runs.md`](src/S2-report-without-the-eight-broker-runs.md) | The same report for 280 runs |
+| [`S3-runs.csv`](src/S3-runs.csv) | One line per run |
+| [`S4-classification-per-category.md`](src/S4-classification-per-category.md) | Correctly classified runs per category, class and arm |
+| [`S5-detection-with-intervals.md`](src/S5-detection-with-intervals.md) | Detection per fault, category and workload, with exact intervals |
+| [`S6-report-all-runs.json`](src/S6-report-all-runs.json) | Machine-readable report, all 288 runs |
+| [`S7-report-without-the-eight-broker-runs.json`](src/S7-report-without-the-eight-broker-runs.json) | Machine-readable report, 280 runs |
+| [`S8-flagged-rows-over-time.pdf`](src/S8-flagged-rows-over-time.pdf) | Figure: runs with a signal above its limit, by time from the start of the fault |
+| [`S9-forest-forms.md`](src/S9-forest-forms.md) | Why the two forms of the waiting-time forest differ (exploratory) |
+| [`S10-alarm-signals-and-limits.md`](src/S10-alarm-signals-and-limits.md) | The alarm signals of both telemetry sets with their limits, and the rule for the limit on processor use |
 
 ## How to read the files
 
